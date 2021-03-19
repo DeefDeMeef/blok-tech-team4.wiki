@@ -2,7 +2,7 @@
 - [Home](home)
 ---
 ### Overview
-- [Taakverdeling en Requirements](Taken)
+- [Taakverdeling en Requirements](TaakverdelingenRequirements)
 ---
 ### Design
 - [Wireframes](Wireframes)
