@@ -1,9 +1,13 @@
-### [Design](Design)
-
-- [Job Stories](Job Stories)
+### Home
+- [Home](home)
+- [Taakverdeling](Taken)
+---
+### Design
 - [Wireframes](Wireframes)
-- [Style Guide](Style Guide)
-
+- [Style Guide](StyleGuide)
+---
+### Topics
+- [Minify assets](minify)
+- [Proper error handling](errors)
 ---
 
-- [Sidebar](_sidebar)
