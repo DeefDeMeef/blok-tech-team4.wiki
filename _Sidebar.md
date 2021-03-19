@@ -1,8 +1,8 @@
-### [Home](home)
+### [Design](Design)
 
-- [Hello World](hello)
-- [Foo](foo)
-- [Bar](bar)
+- [Job Stories](Job Stories)
+- [Wireframes](Wireframes)
+- [Style Guide](Style Guide)
 
 ---
 
