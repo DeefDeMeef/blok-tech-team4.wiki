@@ -2,14 +2,14 @@
 - [Home](home)
 ---
 ### Overview
-- [Taakverdeling en Requirements](TaakverdelingenRequirements)
+- [Taakverdeling en Requirements](Taakverdeling-en-Requirements)
 ---
 ### Design
 - [Wireframes](Wireframes)
-- [Style Guide](StyleGuide)
+- [Style Guide](Style-Guide)
 ---
 ### Topics
-- [Minify assets](Minifyassets)
-- [Proper error handling](Propererrorhandling)
+- [Minify assets](Topic-Minify-assets)
+- [Proper error handling](Topic:-Proper-error-handling)
 ---
 
