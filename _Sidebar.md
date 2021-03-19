@@ -1,6 +1,6 @@
 ### Home
 - [Home](home)
-- [Taakverdeling](Taken)
+- [Taakverdeling en Requirements](Taken)
 ---
 ### Design
 - [Wireframes](Wireframes)
