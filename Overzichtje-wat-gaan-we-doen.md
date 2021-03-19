@@ -35,8 +35,12 @@
   * Liked/Disliked gebruikers
 * Home pagina
   * Filter voor voorkeur
-  * Overzicht van gebruikers (gefilterd op voorkeur)
-  * like/dislike button 
+  * Overzicht van gebruikers profielen (gefilterd op voorkeur)
+  * like/dislike button (bij gebruikers profiel)
+  * Button om chat te beginnen (bij gebruikers profiel)
+* Chat pagina
+  * opgeslagen chats (chat geschiedenis)
+  
 
 
 
