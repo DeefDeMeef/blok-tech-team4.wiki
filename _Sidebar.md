@@ -13,6 +13,6 @@
 - [Proper error handling](Topic-Proper-error-handling)
 - [Passport hash password](Topic-Passport-hash-passwords)
 - [Sockets](Topic-sockets)
-- [ContinousIntegration](Topic-Continous-Integration)
+- [Continuous integration](Topic-Continuous-integration)
 ---
 
