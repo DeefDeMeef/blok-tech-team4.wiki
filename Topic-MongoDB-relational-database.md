@@ -20,3 +20,6 @@ FactuurID  KlantID  bedrag
 ```
 Je ziet hier dat een klant in de database met het ID '1' ook in de database 'facturen' staat. Dus het ID '1' is gekoppeld aan zowel de naam, als de facturen die bij die naam horen.
 De bekendste taal hiervoor is SQL(Structured Query Language)
+
+# Object Oriented
+Een object geörienteerde database is gebaseerd op informatie die gegroepeerd is in een object.
