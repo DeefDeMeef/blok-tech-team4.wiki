@@ -20,6 +20,8 @@
 ### Kai
 * Feature
   * Like/Dislike
+  * Profielen
+
 * Configuratie
   * ESLint
 
