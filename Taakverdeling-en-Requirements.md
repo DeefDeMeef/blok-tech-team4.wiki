@@ -25,6 +25,9 @@
 * Configuratie
   * ESLint
 
+* Topic
+   * Relational database in MongoDB
+
 ### Adriaan
 * Feature
   * Inloggen/registeren
