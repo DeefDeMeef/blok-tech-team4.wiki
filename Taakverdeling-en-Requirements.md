@@ -5,6 +5,7 @@
 # Planning:
 ## Wie gaat wat doen?
 ### Nino
+  * Like/Dislike
 
 ### Sarah
 * Documentatie 
@@ -19,7 +20,6 @@
 
 ### Kai
 * Feature
-  * Like/Dislike
   * Profielen
 
 * Configuratie
