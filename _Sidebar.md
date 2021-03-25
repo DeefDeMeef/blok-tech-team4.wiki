@@ -11,7 +11,7 @@
 ### Topics
 - [Minify assets](Topic-Minify-assets)
 - [Proper error handling](Topic-Proper-error-handling)
-- [Passport hash password](Topic-Passport-hash-passwords)
+- [MongoDB relational database](Topic-MongoDB-relational-database)
 - [Sockets](Topic-sockets)
 - [Continuous integration](Topic-Continuous-integration)
 ---
