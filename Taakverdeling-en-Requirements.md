@@ -44,7 +44,7 @@
   * like/dislike button (bij gebruikers profiel)
   * Button om chat te beginnen (bij gebruikers profiel)
 * Chat pagina
-  * opgeslagen chats (chat geschiedenis)
+  * Real-time chatten met andere gebruikers
   
 
 
