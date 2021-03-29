@@ -10,7 +10,7 @@
 ---
 ### Features
 - Account
-- Profiel
+- [Profiel](profiel aanmaken/bewerken)
 - Chat
 - Voorkeur & like
 ---
