@@ -62,12 +62,12 @@ Het liefst wilde ik een prive chat maken maar dat is helaas anders gelopen doord
 
 ### Welke websocket package gebruiken wij?
 Ik heb geen vergelijkend onderzoek gedaan naar andere websockets maar voor zover ik weet is Socket.io de meest gebruikte met ongeveer 4.3 miljoen downloads per week.
-[Socket.io](https://socket.io/)
-[NPM Link](https://www.npmjs.com/package/socket.io)
+- [Socket.io](https://socket.io/)
+- [NPM Link](https://www.npmjs.com/package/socket.io)
 
 ### Bronnen
-[De geweldige documentatie van Socket.io zelf](https://socket.io/docs/v3/emitting-events/)
-[YouTube: Websockets in 100 seconds & beyond with socket.io](https://www.youtube.com/watch?v=1BfCnjr_Vjg)
-[YouTube: Realtime chat with users & rooms - Socket.io, Node & Express](https://www.youtube.com/watch?v=jD7FnbI76Hg)
-[Stackoverflow](https://stackoverflow.com/)
+- [De geweldige documentatie van Socket.io zelf](https://socket.io/docs/v3/emitting-events/)
+- [YouTube: Websockets in 100 seconds & beyond with socket.io](https://www.youtube.com/watch?v=1BfCnjr_Vjg)
+- [YouTube: Realtime chat with users & rooms - Socket.io, Node & Express](https://www.youtube.com/watch?v=jD7FnbI76Hg)
+- [Stackoverflow](https://stackoverflow.com/)
 
