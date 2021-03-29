@@ -42,4 +42,4 @@ socket.on('chatMessage', message => {
 ```
 Met deze functie kan de server het bericht naar de gebruikers sturen waarvoor het bedoeld is, iedereen in dezelfde room als de huidige gebruiker dus.
 ### Hoe ziet dit eruit in de praktijk?
-Plaatjeesss
+![Imgur](https://i.imgur.com/wFmp9yj.png)
