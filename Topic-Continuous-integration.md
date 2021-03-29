@@ -9,4 +9,4 @@ Ik ga er niet te diep op in maar Digital Ocean is een cloud-based service of Iaa
 # Installaties
 ## Heroku: Cloud Application Platform
 Bij Heroku kan je drukken op “create new app”
-![alt text](http://url/to/img.png)
+![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/Stap1HK.png)
