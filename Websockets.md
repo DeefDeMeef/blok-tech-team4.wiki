@@ -23,10 +23,12 @@ const socket = io.connect("http://localhost:4000")
 ```js
 socket.emit('joinRoom', { username, roomUser })
 ```
-- De server weet wat hij met dit event moet doen namelijk: een user maken en laten joinen in de socket.room die wordt aangevraagd. De room is in ons geval de sport die de gebruiken heeft geselecteerd bij het aanmaken van zijn account.
+- De server weet wat hij met dit event moet doen namelijk: een user maken en laten joinen in de socket.room die wordt aangevraagd. De room is in ons geval de sport die de gebruiker heeft geselecteerd bij het aanmaken van zijn account.
 ```js
 socket.on('joinRoom', ({ username, roomUser }) => {
         const user = userJoin(socket.id, username, roomUser);
 
         socket.join(user.room)
 ```
+- Oke, nu is de connectie gemaakt, is de user gedefinieerd en is de user zijn room gejoined om te praten over zijn favoriete sport.
+- De volgende stap is het daadwerkelijke chatten! 
