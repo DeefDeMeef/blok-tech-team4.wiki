@@ -7,7 +7,26 @@ Stel je hebt een chat, je wil zelf een chat versturen en chats van andere mensen
 - client opent de pagina die de data moet gaan verwerken.
 - client stuurt een http request naar de server om toegang te krijgen tot de websocket.
 - Wanneer de server hiermee akkoord gaat wordt er een response gegeven met een 101 switching protocol.
-- Vanaf dit moment is de connectie compleet en kan data dus bidirectional (beide kanten) op gegeven of verkregen worden.
+- Vanaf dit moment is de connectie compleet en kan data dus bidirectional (beide kanten op) gegeven of verkregen worden.
 
 ### Hoe gebruik ik dit in onze applicatie
-In onze applicatie wilden we graag een chatfunctie zodat je met andere mensen kon praten over een bepaalde sport.
+In onze applicatie wilden we graag een chatfunctie zodat je met andere mensen kon praten over een bepaalde sport. Ik was helemaal nieuw met socket.io en hun documentatie is niet de beste die ik ooit gelezen heb. Dus het implementeren van socket.io op de manier die we graag wilden was dan ook best lastig.
+
+#### Hoe het bij ons werkt:
+- Client opent de chat pagina.
+- Clientside JavaScript stuurt een request om een connectie te maken met de socket.
+```js
+const socket = io.connect("http://localhost:4000")
+```
+- De server vangt deze request op door het connection event.
+- Vervolgens krijgt de server nog een request van een event genaamd "joinRoom".
+```js
+socket.emit('joinRoom', { username, roomUser })
+```
+- De server weet wat hij met dit event moet doen namelijk: een user maken en laten joinen in de socket.room die wordt aangevraagd.
+```js
+socket.on('joinRoom', ({ username, roomUser }) => {
+        const user = userJoin(socket.id, username, roomUser);
+
+        socket.join(user.room)
+```
