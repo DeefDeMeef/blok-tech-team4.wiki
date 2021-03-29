@@ -12,7 +12,7 @@
 -
 ---
 ### Topics
-- [Minify assets](Topic-Minify-assets)
+- [Nodemailer](Topic-Nodemailer)
 - [Proper error handling](Topic-Proper-error-handling)
 - [MongoDB relational database](Topic-MongoDB-relational-database)
 - [Sockets](Websockets)
