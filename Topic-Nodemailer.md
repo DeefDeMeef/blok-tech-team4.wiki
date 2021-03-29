@@ -102,9 +102,33 @@ Wat er in bovenstaand stukje code gebeurd is het onderwater authenticeren van de
 
 <img src="https://user-images.githubusercontent.com/33895563/112862388-01963180-90b6-11eb-8d4e-a904f3c7f55e.png" alt="drawing" width="50%"/>
 
-
 ## Flash Messages
+Als toevoeging aan de mail functie zorg ik ervoor dat de gebruiker feedback krijg d.m.v. flash messages.
 
+```
+npm install connect-flash
+```
+
+**index.js**
+
+```js
+const flash = require(`connect-flash`);
+
+// flash messages
+app.use(flash());
+
+// add message(s) on locals.
+app.use((req, res, next) => {
+  res.locals.messages = req.flash(`success`);
+  next();
+});
+```
+
+**controllers/mailerController.js**
+
+```js
+req.flash(`success`, `Mail verstuurd!`);
+```
 
 ## Bronnen
 
