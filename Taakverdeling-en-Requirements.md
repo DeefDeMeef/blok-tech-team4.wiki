@@ -5,7 +5,9 @@
 # Planning:
 ## Wie gaat wat doen?
 ### Nino
+  * Filter
   * Like/Dislike
+  * Mail functie
 
 ### Sarah
 * Documentatie 
