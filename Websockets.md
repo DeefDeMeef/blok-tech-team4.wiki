@@ -54,5 +54,20 @@ socket.on('chatMessage', message => {
 Met deze functie kan de server het bericht naar de gebruikers sturen waarvoor het bedoeld is, iedereen in dezelfde room als de huidige gebruiker dus.
 Dit is in een notendop hoe een websocket werkt.
 
-### Waarvoor kan je websockets gebruiken?
-Websockets kan je voor veel dingen gebruiken eigenlijk, de meest voorkomende usecase is denk toch het chatten maar je kan ook een multiplayer game maken waarin je realtime tegen elkaar kan spelen.
+### Waarvoor kan je websocket gebruiken?
+Websocket kan je voor veel dingen gebruiken eigenlijk, de meest voorkomende usecase is denk toch het chatten maar je kan ook een multiplayer game maken waarin je realtime tegen elkaar kan spelen.
+
+### Wat wilde ik nog doen?
+Het liefst wilde ik een prive chat maken maar dat is helaas anders gelopen doordat ik moest wachten op andere functies, geeft verder niet want het doel is nogsteeds behaald: een realtime chat met websocket. Verder leek het me erg gaaf om te laten zien dat een gebruiker aan het typen is, dit is niet heel moeilijk maar omdat het nu een room is met meer mensen is het een beetje apart als je telkens ziet wie er aan het typen is daarom is dit er nu uitgelaten. Kortom het is niet helemaal wat ik voor ogen had om te gaan maken maar evengoed is het toch iets geworden met een websocket en een realtime chat.
+
+### Welke websocket package gebruiken wij?
+Ik heb geen vergelijkend onderzoek gedaan naar andere websockets maar voor zover ik weet is Socket.io de meest gebruikte met ongeveer 4.3 miljoen downloads per week.
+[Socket.io](https://socket.io/)
+[NPM Link](https://www.npmjs.com/package/socket.io)
+
+### Bronnen
+[De geweldige documentatie van Socket.io zelf](https://socket.io/docs/v3/emitting-events/)
+[YouTube: Websockets in 100 seconds & beyond with socket.io](https://www.youtube.com/watch?v=1BfCnjr_Vjg)
+[YouTube: Realtime chat with users & rooms - Socket.io, Node & Express](https://www.youtube.com/watch?v=jD7FnbI76Hg)
+[Stackoverflow](https://stackoverflow.com/)
+
