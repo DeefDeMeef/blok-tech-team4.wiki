@@ -11,7 +11,7 @@
 ### Features
 - Account
 - [Profiel](profiel-aanmaken-bewerken)
-- Chat
+- [Chat](https://github.com/DeefDeMeef/blok-tech-team4/wiki/Feature:-Chatten)
 - Voorkeur & like
 ---
 ### Topics
