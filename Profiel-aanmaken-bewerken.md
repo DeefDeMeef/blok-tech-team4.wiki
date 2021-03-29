@@ -1,0 +1,1 @@
+In onze app is het essentieel om je eigen profiel te hebben. Op basis van je profiel gaan andere gebruikers de beslissing maken jou te liken of niet. 
