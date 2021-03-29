@@ -73,3 +73,7 @@ Hier kan ik nog de nodige dingen aanpassen en hier kan ik drukken op deploy om d
 
 # Bronnen
 Özcan, F. (2020, 18 februari). Node.js+Socket.io+Nginx - Ferit Özcan. Medium. https://medium.com/@feritzcan/node-js-socket-io-1cde93315a7d
+
+DigitalOcean – The developer cloud. (z.d.). Digital Ocean. https://www.digitalocean.com/
+
+Cloud Application Platform | Heroku. (2021, 17 april). Heroku. https://www.heroku.com/
