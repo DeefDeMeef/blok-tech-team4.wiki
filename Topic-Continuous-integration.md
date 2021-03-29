@@ -64,7 +64,9 @@ Tenslotte druk ik op Launch basic app en dan kom ik op het overzichtscherm:
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/OverzichtDO.png)
 
 Hier kan ik nog de nodige dingen aanpassen en hier kan ik drukken op deploy om de app te launchen. Je kan zelfs de live console zien:
+
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/ConsoleDO.png)
+
 # Voordelen en Nadelen
 
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/VenN.png)
