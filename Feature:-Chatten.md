@@ -43,3 +43,9 @@ socket.on('chatMessage', message => {
 Met deze functie kan de server het bericht naar de gebruikers sturen waarvoor het bedoeld is, iedereen in dezelfde room als de huidige gebruiker dus.
 ### Hoe ziet dit eruit in de praktijk?
 ![Imgur](https://i.imgur.com/wFmp9yj.png)
+
+### Bronnen
+- [De geweldige documentatie van Socket.io zelf](https://socket.io/docs/v3/emitting-events/)
+- [YouTube: Websockets in 100 seconds & beyond with socket.io](https://www.youtube.com/watch?v=1BfCnjr_Vjg)
+- [YouTube: Realtime chat with users & rooms - Socket.io, Node & Express](https://www.youtube.com/watch?v=jD7FnbI76Hg)
+- [Stackoverflow](https://stackoverflow.com/)
