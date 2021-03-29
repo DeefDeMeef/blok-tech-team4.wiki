@@ -21,7 +21,7 @@ npm install nodemailer
 
 ## Hoe gebruik ik Nodemailer binnen onze applicatie?
 
-De gebruiker kan via de route /mail door middel van een formulier een mailtje sturen naar het "Support Team" van de app.
+De gebruiker kan via de route **/mail** door middel van een formulier een mailtje sturen naar het "Support Team" van de app.
 Dit kan een vraag of een suggestie zijn. De gebruiker vult zijn/haar e-mail in, vervolgens het onderwerp van de mail en 
 het stukje tekst met de vraag of een suggestie.
 
@@ -34,7 +34,7 @@ Allereerst toen ik begon met het opzetten van de mail functionaliteit verstuurde
 
 ## Hoe ziet het er uit in code?
 
-### Transport/authenticatie
+### Transporter
 
 **controllers/mailController.js**
 
@@ -55,6 +55,54 @@ const transporter = nodemailer.createTransport({
 Zoals je in bovenstaand stukje code kunt zien require ik een aantal modules die ik nodig heb om de mail functie te schrijven.
 **dotenv** heb ik bijvoorbeeld nodig om het wachtwoord van de e-mail secure te houden zodat deze niet op GitHub belandt. Uiteraard
 require ik ook **nodemailer**. Vervolgens leg ik de credentials vast om in te kunnen loggen.
+
+## De functie zelf: sendMail()
+
+**controllers/mailController.js**
+
+```js
+exports.sendMail = (req, res) => {
+  const imagePath = path.join(__dirname, '../static/images/banner.jpeg')
+  const mailOptions = {
+    from: `matchingapptech@gmail.com`,
+    to: req.body.email,
+    subject: req.body.subject,
+    html: `<img src="cid:banner" style="width: 50%; height: 50%; margin-bottom: 2em;"/><br>${req.body.message}<p><b>Dit e-mailbericht is een service van MATCHING APP. Wij pakken uw vraag/suggestie zo spoedig mogelijk op</b> &#128221;</p>`,
+    attachments: [{
+        filename: 'banner.jpeg',
+        path: imagePath,
+        cid: 'banner' 
+    }]
+  };
+```
+
+Binnen de variable mailOptions leg ik de waardes binnen de properties vast die denk ik wel vanzelfsprekend zijn. Wat er in de property html in het begin staat: `<img src="**cid:banner**" style="width: 50%; height: 50%; margin-bottom: 2em;"/>`, sluit aan op **cid: 'banner'** in de property **attachments**. Wat ik hier doe is het toewijzen van een attachment naar een `<img>` tag binnen HTML. Op deze manier kun je dus
+logo's of banners of wat voor afbeelding dan ook toevoegen aan je bericht. 
+
+Daarnaast geeft ik een emoji mee met de HTML content omdat Nodemailer Unicode support dus waarom niet.
+
+## Authenticate & send
+
+**controllers/mailController.js**
+
+```js
+  transporter.sendMail(mailOptions, (error, info) => {
+    if (error) {
+      console.log(error);
+    } else {
+      console.log(`Email sent: ${info.response}`);
+    }
+  });
+  req.flash(`success`, `Mail verstuurd!`);
+  res.redirect(`mail`);
+};
+```
+
+Wat er in bovenstaand stukje code gebeurd is het onderwater authenticeren van de credentials die gedefinieerd staan in de variable **transporter**. Vervolgens wordt de functie sendMail uitgevoerd en wordt de email verstuurd.
+
+
+
+## Flash Messages
 
 
 ### Why this is useful for our project
