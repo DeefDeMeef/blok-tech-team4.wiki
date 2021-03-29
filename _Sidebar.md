@@ -12,7 +12,7 @@
 - [Minify assets](Topic-Minify-assets)
 - [Proper error handling](Topic-Proper-error-handling)
 - [MongoDB relational database](Topic-MongoDB-relational-database)
-- [Sockets](Topic-sockets)
+- [Sockets](Websockets)
 - [Continuous integration](Topic-Continuous-integration)
 ---
 
