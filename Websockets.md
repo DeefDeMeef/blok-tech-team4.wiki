@@ -32,4 +32,27 @@ socket.on('joinRoom', ({ username, roomUser }) => {
         socket.join(user.room)
 ```
 - Oke, nu is de connectie gemaakt, is de user gedefinieerd en is de user zijn room gejoined om te praten over zijn favoriete sport.
-- De volgende stap is het daadwerkelijke chatten! 
+- De volgende stap is het daadwerkelijke chatten! Dit doen we weer met een event die vanaf de client naar de server gaat en weer terug.
+```js
+messageForm.addEventListener('submit', (e) => {
+  e.preventDefault()
+  let msg = e.target.elements.msg.value;
+  console.log(msg)
+
+  socket.emit('chatMessage', msg)
+
+  e.target.elements.msg.value = '';
+})
+```
+messageForm is het formulier waarin de gebruiker zijn bericht kan typen, de functie maakt vervolgens een variable van dit bericht en emit dit met als event chatMessage. Dit event staat gedefinieerd in de server waardoor de server weet wat hij ermee moet doen.
+```js
+socket.on('chatMessage', message => {
+  const user = getCurrentUser(socket.id)
+  io.to(user.room).emit('message', formatMessage(user.username, message))
+})
+```
+Met deze functie kan de server het bericht naar de gebruikers sturen waarvoor het bedoeld is, iedereen in dezelfde room als de huidige gebruiker dus.
+Dit is in een notendop hoe een websocket werkt.
+
+### Waarvoor kan je websockets gebruiken?
+Websockets kan je voor veel dingen gebruiken eigenlijk, de meest voorkomende usecase is denk toch het chatten maar je kan ook een multiplayer game maken waarin je realtime tegen elkaar kan spelen.
