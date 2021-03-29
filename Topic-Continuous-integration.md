@@ -22,7 +22,7 @@ Ook kan ik drukken op deploy.
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/Stap6HK.png)
 Dan krijg ik een live console met de app die deployed. De envoriment elements moest ik zelf vinden in de instellingen anders werkte de app niet.
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/ConfigVarsHK.png)
-## DigitalOcean – The developer cloud'
+## DigitalOcean – The developer cloud
 Als je op Digital Ocean een nieuwe app wilt creëren dan kom je als eerst op dit scherm:
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/Stap1DO.png)
 Hier klik ik op Github aangezien mijn project op Github staat.
