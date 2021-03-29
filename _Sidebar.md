@@ -9,7 +9,10 @@
 - [Style Guide](Style-Guide)
 ---
 ### Features
--
+- Account
+- Profiel
+- Chat
+- Voorkeur & like
 ---
 ### Topics
 - [Nodemailer](Topic-Nodemailer)
