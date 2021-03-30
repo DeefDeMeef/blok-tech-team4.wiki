@@ -9,7 +9,7 @@
 - [Style Guide](Style-Guide)
 ---
 ### Features
-- Account
+- [Account](Account)
 - [Profiel](profiel-aanmaken-bewerken)
 - [Chat](https://github.com/DeefDeMeef/blok-tech-team4/wiki/Feature:-Chatten)
 - Voorkeur & like
