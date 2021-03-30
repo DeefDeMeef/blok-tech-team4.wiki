@@ -76,7 +76,7 @@ Hier kan ik nog de nodige dingen aanpassen en hier kan ik drukken op deploy om d
 
 # Voordelen en Nadelen
 
-![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/VenN.png)
+![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/VenNverbeterd.png)
 
 # Bronnen
 Özcan, F. (2020, 18 februari). Node.js+Socket.io+Nginx - Ferit Özcan. Medium. https://medium.com/@feritzcan/node-js-socket-io-1cde93315a7d
