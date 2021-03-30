@@ -108,7 +108,7 @@ const UserForm = new mongoose.Schema({
 });
 ```
 # Register
-De gebruiker heeft alle velden ingevult en drukt op "lets go". Zodra dat gebeurt is wordt de onderstaande code geactiveerd als het ware. Ten eerste wordt het wachtwoord gehashed met bcrypt. Vervolgens pakt hij alle tables uit de variabele user en gaan hij alle velden langs voor wat er ingevult is door de gebruiker. Dan worden alle gegevens in de database opgeslagen. Als dat lukt wordt de gebruiker doorgestuurd naar login om vervolgens te kunnen inloggen. Als dat niet lukt dan wordt de error gecatcht en dan krijgt de gebruiker een error in zijn/haar scherm.
+De gebruiker heeft alle velden ingevult en drukt op "maak account aan". Zodra dat gebeurt is wordt de onderstaande code geactiveerd als het ware. Ten eerste wordt het wachtwoord gehashed met bcrypt. Vervolgens pakt hij alle tables uit de variabele user en gaan hij alle velden langs voor wat er ingevult is door de gebruiker. Dan worden alle gegevens in de database opgeslagen. Als dat lukt wordt de gebruiker doorgestuurd naar login om vervolgens te kunnen inloggen. Als dat niet lukt dan wordt de error gecatcht en dan krijgt de gebruiker een error in zijn/haar scherm.
 ```js
 app.post(`/registered`, async (req, res) => {
   try {
