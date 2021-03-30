@@ -78,6 +78,9 @@ Hier kan ik nog de nodige dingen aanpassen en hier kan ik drukken op deploy om d
 
 ![alt text](https://github.com/DeefDeMeef/blok-tech-team4/blob/main/wiki/images/VenNverbeterd.png)
 
+# Conclusie
+Het komt er dus op neer dat Digital Ocean veel meer te bieden heeft, maar wel dus met een startprijs. Ik vond het de 5 euro wel waard omdat ik gratis geld erbij kreeg omdat ik student ben. Heroku is een prima app en het kost niets, maar de voordelen van Digital Ocean overtreffen het in mijn ogen.
+
 # Bronnen
 Özcan, F. (2020, 18 februari). Node.js+Socket.io+Nginx - Ferit Özcan. Medium. https://medium.com/@feritzcan/node-js-socket-io-1cde93315a7d
 
