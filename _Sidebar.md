@@ -16,7 +16,7 @@
 ---
 ### Topics
 - [Nodemailer](Topic-Nodemailer)
-- [Proper error handling](Topic-Proper-error-handling)
+- [Minifying CSS with Sass](Minifying-CSS-with-Sass)
 - [MongoDB relational database](Topic-MongoDB-relational-database)
 - [Sockets](Websockets)
 - [Continuous integration](Topic-Continuous-integration)
