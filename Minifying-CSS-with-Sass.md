@@ -96,15 +96,18 @@ En een voorbeeld van de inhoud van de main.scss:
 - overzichtelijke mappenstructuur 
 - gebruik alleen de code die je nodig hebt
 
-## Het runnen van je script
+## Het runnen Sass
 
-Om Sass te kunnen gebruiken voor dit project heb ik twee terminals moeten gebruiken. 1 terminal voor het starten van de server met Nodemon 
+Om Sass te kunnen gebruiken voor dit project heb ik twee terminals moeten gebruiken. 1 terminal voor het starten van de server met Nodemon `npm run start` en de andere voor het runnen van Sass `npm run build`.
 
-## Het installeren van Sass SCSS
+## Sass als dev-dependencie
 
-Sass is geïnstalleerd als een dev-dependency omdat het alleen gebruikt wordt door de developer. 
+Sass is geïnstalleerd als een dev-dependency omdat het alleen gebruikt wordt door de developer. In de package.json file staat de extensie dan ook onder dev-dependencies.
 
+## Bronnen
 
+https://sass-lang.com/
+https://github.com/sass/node-sass
 
 
 
